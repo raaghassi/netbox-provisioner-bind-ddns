@@ -1,17 +1,17 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended",
-    ":dependencyDashboard"
+    "local>raaghassi/renovate-aghassi-net"
   ],
   "description": [
+    "Fleet policy (dashboard approval, timezone, registryAliases, shared",
+    "packageRules) comes from the local>raaghassi/renovate-aghassi-net preset (default.json).",
+    "",
     "Processed by the central runner (raaghassi/renovate-aghassi-net).",
     "Default managers (pep621, pip_requirements, github-actions).",
     "Dashboard-approval: PRs only when ticked on the Dependency Dashboard."
   ],
   "baseBranchPatterns": [
     "dev"
-  ],
-  "dependencyDashboardApproval": true,
-  "timezone": "America/Chicago"
+  ]
 }
