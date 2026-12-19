@@ -1,0 +1,32 @@
+{
+    "failed_checks": [
+        {
+            "file": "/README.md",
+            "findings": [
+                {
+                    "resource": "e1a86f3beba0647027756a96bf4725164ceba5b8",
+                    "check_ids": [
+                        "CKV_SECRET_6"
+                    ]
+                }
+            ]
+        },
+        {
+            "file": "/netbox_dns_bridge/tests/configuration.py",
+            "findings": [
+                {
+                    "resource": "33234632e1337c5376298605a6b781e1b8e74908",
+                    "check_ids": [
+                        "CKV_SECRET_6"
+                    ]
+                },
+                {
+                    "resource": "b068580875905427186a70afd0a29db7a6accbe5",
+                    "check_ids": [
+                        "CKV_SECRET_6"
+                    ]
+                }
+            ]
+        }
+    ]
+}
